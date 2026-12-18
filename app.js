@@ -4,9 +4,9 @@ const previewTheme = params.get("theme");
 if (previewTheme === "light" || previewTheme === "dark") {
 document.documentElement.setAttribute("data-theme", previewTheme);
 }
-const navLinks = Array.from(document.querySelectorAll(".top-nav a[href^='#']"));
-const sections = navLinks
-.map((a) => document.getElementById(a.getAttribute("href").slice(1)))
+const navLinks = Array.from(document.querySelectorAll(".top-nav a[href^='#'], .mobile-taskbar a[href^='#']"));
+const sections = ["overview", "projects", "publications", "skills", "experience"]
+.map((id) => document.getElementById(id))
 .filter(Boolean);
 function setCurrent(id) {
 navLinks.forEach((a) => {
