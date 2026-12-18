@@ -1,0 +1,187 @@
+{
+  "name": "Tung Phung",
+  "headline": "Cybersecurity Engineer · AI Security · SOC Analyst",
+  "objective": "Information Security student and aspiring Cybersecurity Engineer with hands-on experience in Security Operations, threat detection, SIEM systems, and AI/ML-based security research. Experienced in working with Wazuh, ELK Stack, network security datasets, and machine learning approaches for intrusion detection. Interested in combining cybersecurity domain knowledge with AI-driven analytics to improve threat detection, security monitoring, and automated incident response. Currently developing research and practical projects in AI Security, Federated Learning, and Network Intrusion Detection Systems.",
+  "updated_at": "2026-12-18T17:25:43+07:00",
+  "contact": {
+    "email": "tungphungptt@gmail.com",
+    "phone": "+84397281222",
+    "linkedin": "https://www.linkedin.com/in/tung-phung-791672440/",
+    "github": "https://github.com/tungphungptt",
+    "location": "Hanoi, Vietnam"
+  },
+  "education": [
+    {
+      "id": "edu-ptit",
+      "period": "2024 - Present",
+      "institution": "Posts and Telecommunications Institute of Technology (PTIT)",
+      "degree": "Bachelor's Degree in Information Security",
+      "location": "Hanoi, Vietnam",
+      "details": [],
+      "visibility": "public"
+    }
+  ],
+  "publications": [
+    {
+      "id": "pub-isdia-2027",
+      "title": "An Evidence-Verified Multi-Agent Model for Reducing False Positive Alerts in Security Operations Centers",
+      "lines": [
+        "ISDIA-2027 (University of Wollongong in Dubai, Hybrid, 09-10 Jan 2027) ? Proceedings in Springer LNNS Series (indexed in Scopus, EI Compendex, SCImago, and Web of Science).",
+        "Status: Presented & completed (Paper ID: 439).",
+        "Investigated evidence-verified collaborative multi-agent analysis and validation workflows to reduce false-positive alerts and improve analyst decision-making in SOC environments."
+      ],
+      "year": "2027",
+      "venue_type": "conference",
+      "author_role": "",
+      "doi_or_url": ""
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-ptit-lab",
+      "period": "2025 - Present",
+      "organization": "PTIT Research Lab",
+      "role": "AI Security Researcher",
+      "location": "Hanoi, Vietnam",
+      "bullets": [
+        "Researching AI-driven cybersecurity, threat detection, and Machine Learning applications in security monitoring.",
+        "Exploring Machine Learning and Federated Learning for NIDS, focusing on non-IID data, class imbalance, and rare attack detection.",
+        "Conducting literature reviews, implementing experimental pipelines, and evaluating models using security datasets and metrics such as Macro-F1, Precision, and Recall.",
+        "Investigating AI-assisted security analytics and alert analysis for SOC workflows."
+      ],
+      "technologies": [
+        "Python",
+        "Machine Learning",
+        "Federated Learning",
+        "NIDS",
+        "SOC Analytics"
+      ],
+      "visibility": "public"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-hanoiflow",
+      "period": "09/2026 - 11/2026",
+      "title": "hanoiFlow – AI-Powered Traffic Congestion Forecasting Platform",
+      "subtitle": "AI / Computer Vision Project",
+      "category": "ai_cv",
+      "status": "completed",
+      "bullets": [
+        "Developed a computer vision platform for vehicle detection, traffic analysis, and congestion forecasting 5, 10, and 15 minutes ahead.",
+        "Extracted traffic indicators including vehicle count, road occupancy, and stationary vehicle ratio to construct a Congestion Index (CI).",
+        "Implemented time-series forecasting, prediction verification, interactive traffic visualization, and alternative route comparison.",
+        "Built analytical tools for evaluating prediction performance and exporting results in JSON, CSV, Excel, and PDF."
+      ],
+      "technologies": [
+        "Python",
+        "Computer Vision",
+        "YOLOX",
+        "Machine Learning",
+        "Time-Series Forecasting",
+        "OpenStreetMap",
+        "Web Development"
+      ],
+      "repo_url": "",
+      "demo_url": ""
+    },
+    {
+      "id": "proj-cred-dumping",
+      "period": "12/2025 - 01/2026",
+      "title": "Credential Dumping Detection & Investigation Lab",
+      "subtitle": "Cybersecurity - Detection Engineering Project",
+      "category": "security_soc",
+      "status": "completed",
+      "bullets": [
+        "Built a Windows security monitoring lab using Wazuh to investigate credential dumping and suspicious process activities.",
+        "Analyzed process-access telemetry associated with LSASS and configured monitoring using Windows Event Logs and Sysmon.",
+        "Developed and tested detection rules, correlated security events, and investigated suspicious activities.",
+        "Mapped detection scenarios to MITRE ATT&CK and documented investigation workflows."
+      ],
+      "technologies": [
+        "Wazuh",
+        "Sysmon",
+        "Windows Event Logs",
+        "MITRE ATT&CK",
+        "SIEM"
+      ],
+      "repo_url": "",
+      "demo_url": ""
+    },
+    {
+      "id": "proj-ml-academy-vn",
+      "period": "08/2026 - Present",
+      "title": "ML Academy VN – Interactive Machine Learning & Deep Learning Learning Platform",
+      "subtitle": "Full-Stack Development / AI Education Project",
+      "category": "fullstack",
+      "status": "in_progress",
+      "bullets": [
+        "Developed a Vietnamese ML/DL learning platform featuring structured lessons, quizzes, practical labs, and interactive algorithm visualizations.",
+        "Implemented interactive Python Code Labs with browser-based execution using Pyodide and Web Workers.",
+        "Integrated authentication, learning progress tracking, quizzes, bookmarks, notes, and personalized dashboards.",
+        "Built a curriculum featuring 59 lessons, 133 quizzes, 13 labs, and 27 Jupyter notebooks."
+      ],
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Prisma",
+        "SQLite",
+        "Python",
+        "Pyodide",
+        "Docker"
+      ],
+      "repo_url": "",
+      "demo_url": ""
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill-sec-soc",
+      "name": "Security Operations & Detection",
+      "items": [
+        "Wazuh",
+        "ELK Stack",
+        "SIEM",
+        "Sysmon",
+        "Windows Event Logs",
+        "MITRE ATT&CK",
+        "LSASS Telemetry",
+        "Threat Detection",
+        "SOC Alert Triage"
+      ],
+      "visibility": "public"
+    },
+    {
+      "id": "skill-ai-ml",
+      "name": "AI Security & Machine Learning",
+      "items": [
+        "Python",
+        "Federated Learning",
+        "Network Intrusion Detection (NIDS)",
+        "Non-IID & Class Imbalance",
+        "Multi-Agent Verification",
+        "YOLOX & Computer Vision",
+        "Time-Series Forecasting",
+        "Macro-F1 / Precision / Recall"
+      ],
+      "visibility": "public"
+    },
+    {
+      "id": "skill-fullstack",
+      "name": "Full-Stack & Systems",
+      "items": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "Prisma",
+        "SQLite / PostgreSQL",
+        "Pyodide & Web Workers",
+        "Docker",
+        "Playwright"
+      ],
+      "visibility": "public"
+    }
+  ]
+}
